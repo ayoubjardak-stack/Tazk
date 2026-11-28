@@ -2,6 +2,17 @@
 
 A lightweight, focused desktop task manager built with [Tauri 2](https://tauri.app) and vanilla HTML, CSS and JavaScript. No bundler, no runtime dependencies on the frontend — just a clean, fast app that keeps your tasks organized and your data on your machine.
 
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/hacker-theme.png" alt="Tazk with the Hacker theme" width="420"></td>
+    <td align="center"><img src="screenshots/settings.png" alt="The Settings window: theme, accent color and text size" width="420"></td>
+  </tr>
+  <tr>
+    <td align="center">Hacker theme</td>
+    <td align="center">Settings</td>
+  </tr>
+</table>
+
 ## Overview
 
 Tazk is a lightweight, offline desktop application for managing a personal to-do list. It runs as a native desktop window while being built entirely with web technologies, giving it the simplicity of a web app with the feel of a native program. All data stays on the user's machine.
